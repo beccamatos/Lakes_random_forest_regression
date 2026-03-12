@@ -493,7 +493,7 @@ print(f'On average, each tree has {tree_nodes.mean():.1f} nodes. The smallest tr
 
 features = X_train.columns[sfs.get_support()]
 
-tree.plot_tree(model.estimators_[numpy.argmin(tree_nodes)],
+tree.plot_tree(model.estimators_[nump.argmin(tree_nodes)],
                feature_names = features, 
                filled = True);
 
